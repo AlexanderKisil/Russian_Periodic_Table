@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Периодическая система регионов РФ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="panel" id="panel" data-empty="true" aria-label="Подробности региона">
+    <div class="panel__card-wrap" id="panelCardWrap">
+      <div class="panel__card" id="panelCard" aria-hidden="true">
+        <div class="panel__card-body">
+          <div class="panel__card-name" id="panelCardName"></div>
+          <div class="panel__card-letter" id="panelCardLetter"></div>
+          <div class="panel__card-vrp" id="panelCardVrp"></div>
+        </div>
+      </div>
+    </div>
+    <h2 class="panel__title" id="panelTitle"></h2>
+    <div class="panel__body" id="panelBody"></div>
+    <p class="panel__empty" id="panelEmpty">Наведите на карточку или кликните для выбора региона</p>
+  </aside>
+
+  <div class="page-wrap">
+  <header class="header">
+    <div class="header__inner">
+      <h1 class="header__title">Периодическая система регионов РФ</h1>
+      <p class="header__subtitle">Субъекты Российской Федерации по социально-экономическим показателям</p>
+      <div class="header__controls">
+        <label class="header__label">
+          Сортировка по:
+          <select class="header__select" id="sortBy" aria-label="Выбор показателя для сортировки">
+            <option value="vrp_per_capita">ВРП на душу населения</option>
+            <option value="population">Население</option>
+            <option value="avg_salary">Средняя зарплата</option>
+            <option value="density">Плотность населения</option>
+            <option value="unemployment_rate">Уровень безработицы</option>
+            <option value="investment">Инвестиции</option>
+          </select>
+        </label>
+      </div>
+      <div class="cluster-legend" aria-label="Фильтр групп по населению (вкл/выкл)">
+        <button type="button" class="cluster-legend__item cluster-legend__item--1" data-cluster="1" aria-pressed="true" title="Очень малые: &lt; 200 тыс">Очень малые</button>
+        <button type="button" class="cluster-legend__item cluster-legend__item--2" data-cluster="2" aria-pressed="true" title="Малые: 200 тыс – 1 млн">Малые</button>
+        <button type="button" class="cluster-legend__item cluster-legend__item--3" data-cluster="3" aria-pressed="true" title="Средние: 1 млн – 3 млн">Средние</button>
+        <button type="button" class="cluster-legend__item cluster-legend__item--4" data-cluster="4" aria-pressed="true" title="Крупные: &gt; 3 млн">Крупные</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="region-grid" id="regionGrid" aria-label="Сетка регионов">
+      <!-- Карточки рендерятся через JS -->
+    </section>
+  </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+metric,explain
+id,Идентификатор региона
+regin_name,Название региона
+population,"Население, чел."
+avg_salary,Усредненные зарплаты (тыс. рублей)
+unemployment_share,"Безработица, %"
+population_city_share,"Доля городского населения, %"
+population_density,"Плотность населения, чел. на 1 кв. км"
+capital_investment,Инвест в капитал (млн. рублей)
+grp_per_capita,"ВРП на душу населения за 2025 год, руб."
